@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex × Claude 对抗审查"
+  short_description: "让 Codex 主驾、Claude 只读挑刺并由 Codex 裁决"
+  default_prompt: "使用 $codex-claude-review 审查当前项目的进度、关键决策和下一步优化。"
