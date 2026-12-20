@@ -1,5 +1,7 @@
 # Codex × Claude Adversarial Review
 
+简体中文 | [English](README.en.md)
+
 一个由 Codex 主驾、Claude Code CLI 只读挑刺、再由 Codex 独立核验与裁决的对抗审查 Skill。
 
 它适合代码、架构、产品规则、文档和工作流审查，支持老项目体检、改动前审查、改动后复核、规则审计和定向审查。
